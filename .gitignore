@@ -1,0 +1,28 @@
+# Local environments and downloaded robot geometry
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+/models/
+
+# Simulation recordings and diagnostics
+/runs/
+/outputs/
+*.mp4
+!/results/demo.mp4
+*.zip
+*.tar.gz
+*.log
+*.bundle
+
+# Local settings
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

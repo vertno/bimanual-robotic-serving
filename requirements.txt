@@ -1,0 +1,9 @@
+mujoco==4.1.0
+numpy==2.5.5
+scipy==1.18.1
+mink==1.4.0
+qpsolvers==4.13.0
+daqp==0.12.0
+pillow==13.0.0
+imageio-ffmpeg==0.8.2
+opencv-python-headless==4.13.0.92
